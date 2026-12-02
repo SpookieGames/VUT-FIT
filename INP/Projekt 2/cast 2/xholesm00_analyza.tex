@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[slovak]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{caption}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+{\LARGE\bfseries INP - projekt 2 časť 2}\par
+Michal Holeša (xholesm00) \quad$\cdot$\quad partner: Trung Hieu Nguyen (xnguyet01)\par
+vstup: \texttt{michaltrunghieuholesanguyen} $\rightarrow$ \texttt{mvchiltrmnghqmchwlqstngbfln}
+
+\section*{1. Výsledky merania}
+\begin{table}[H]
+\centering
+\begin{tabular}{lcc}
+\toprule
+ & \textbf{xholesm00 (ja)} & \textbf{xnguyet01 (partner)} \\
+\midrule
+Cycles & 488 & 651 \\
+Commit\# & 469 & 495 \\
+IPC & 0,96 & 0,76 \\
+Branch accuracy & 92,86\,\% & 72,04\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{2. Vysvetlenie rozdielov}
+Moje riešenie: samohlásku rozpoznám bitovou maskou (sll+srai), kľúč aj cyklický posun vyberiem cez and/xor/slt, v~slučke je len jediný skok (28 skokov, 2 chybné predikcie). \newline
+Partnerove riešenie: porovnáva znak s 6 samohláskami radom beq a skáče cez j, spolu 211 skokov a 59 chybných predikcií. Každá zahodí obsah Reorder Buffera (flush), preto má o~26 inštrukcií a o~163 cyklov viac.
+
+\section*{3. Screenshoty zo simulátora}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{img/shot_xnguyet01_c39.png}
+\caption*{\textbf{xnguyet01 cyklus 39}}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{img/shot_xnguyet01_c40.png}
+\caption*{\textbf{xnguyet01 cyklus 40}}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{img/shot_xholesm00.png}
+\caption*{\textbf{Moje riešenie cyklus 17}}
+\end{figure}
+
+\end{document}
