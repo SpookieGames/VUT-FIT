@@ -1,0 +1,27 @@
+# build directories (main program and test suites)
+build/
+
+# object files and dependency files (gcc -MMD), wherever they are built
+*.o
+*.d
+
+# test binaries built next to their sources
+/tests/hashtable/test_htab
+/tests/hashtable/test_htab_destroy
+/tests/stack/test_stack
+/tests/stack_gs/test_stack
+/tests/scanner/test_scanner
+/tests/scanner/test_scanner_todo
+/tests/scanner/test_scanner_examples
+/tests/scanner/test_dstring
+/tests/allocator/test_allocator
+/tests/allocator/test_allocator_vg
+
+/tests/parser/build
+/tests/parser_expression_mocking/build
+/tests/parser/expression/build
+/tests/integration/build
+/tests/symtable/build
+/tests/codegen/build
+tests/ast/build
+/.vscode
