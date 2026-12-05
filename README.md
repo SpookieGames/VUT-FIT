@@ -19,6 +19,7 @@ Každý priečinok zodpovedá jednému predmetu.
 | `IVS`     | Praktické aspekty vývoje software      | [Tímový projekt](https://github.com/honzakralem/ivs-project-2), testovanie |
 | `INP`     | Návrh počítačových systémů             |                                             |
 | `ISS`     | Signály a systémy                      |                                             |
+| `IFJ`     | Formální jazyky a překladače      | [Tímový projekt](https://github.com/real-countryman/ifj) |
 
 ## Použité jazyky
 
