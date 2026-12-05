@@ -1,11 +1,5 @@
 # VUT FIT – školské projekty
 
-Repozitár obsahuje projekty a cvičenia z bakalárskeho štúdia na Fakulte informačných technológií VUT v Brne.
-
-## Štruktúra
-
-Každý priečinok zodpovedá jednému predmetu.
-
 | Priečinok | Predmet                                | Obsah                                       |
 | --------- | -------------------------------------- | ------------------------------------------- |
 | `ISC`     | Počítačový seminář                     | Úvodný predmet pred IZP                     |
@@ -20,7 +14,3 @@ Každý priečinok zodpovedá jednému predmetu.
 | `INP`     | Návrh počítačových systémů             |                                             |
 | `ISS`     | Signály a systémy                      |                                             |
 | `IFJ`     | Formální jazyky a překladače      | [Tímový projekt](https://github.com/real-countryman/ifj) |
-
-## Použité jazyky
-
-C, Python, Bash, VHDL, LaTeX, ASM
