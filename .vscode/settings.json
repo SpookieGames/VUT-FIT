@@ -1,4 +1,8 @@
 {
     "cmake.sourceDirectory": "${workspaceFolder}/IVS/Projekt 1",
-    "cmake.buildDirectory": "${sourceDirectory}/build"
+    "cmake.buildDirectory": "${sourceDirectory}/build",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.clang_format_style": "file",
+    "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64"
 }
